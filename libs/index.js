@@ -1,11 +1,6 @@
 var fs = require('fs');
 var xlsx = require('xlsx');
 var cvcsv = require('csv');
-var support = require('./support');
-
-module.exports = support;
-
-
 exports = module.exports = XLSX_json;
 
 function XLSX_json (config, callback) {
